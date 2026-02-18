@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box; 
+    font-family: Instrument Serif;
+}
+body {
+    background-color: #FFFBEF;
+}
+
+header{
+    margin: 0px 70px 20px 70px;
+    padding: 25px 25px 25px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    background-color: #FFFBEF;
+    border-bottom: #BE4604 solid 2px;
+}
+
+.navbar{
+    display: flex;
+    gap: 20px;
+}
+main{
+    margin: 70px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #BE4604;
+    font-weight: 300;
+}
+
+p{
+    color: #BE4604;
+    font-weight: 200;
+}
+
+h1{
+    font-size: 4em;}
+
+h2{
+    font-size: 4em;
+}
+
+
+p{
+    font-family: Rethink Sans;
+    font-size: 1.2rem;
+}
+
+.logo{
+    height: auto;
+    width: 20vw;
+}
+
+li{
+    list-style: none;
+}
+a{
+    color: #BE4604;
+    text-decoration: none;
+    font-family: Rethink Sans;
+    text-transform: uppercase;
+}
+
+img{
+    height: auto;
+    width: 20vw;
+}
+
+button {
+    background-color: #968140;
+    color: #FFFBEF;
+    font-family: "Rethink Sans", sans-serif;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.cta{
+    align-items: center;
+    margin-top: 100px;
+}
+
+.seccion{
+    border: 2px solid  #BE4604;
+    border-radius: 30px;
+    margin-top: 60px;
+    padding: 40px;
+    display: flex;
+    align-items: center;      /* centra verticalmente */
+    justify-content: space-between;
+    gap: 60px;
+    padding: 60px 70px;
+}
+.textoseccion {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 20px;
+}
+
+.imagenseccion{
+    width: 50%;
+    max-width: 400px;   /* límite real */
+    height: auto;
+}
+
+.imgtodas{
+    width: 50%;
+    max-width: 600px;   /* límite real */
+    height: auto;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #BE4604;
+}
+
+.rrss{
+    height: 5vh;
+    width: auto;
+}
+
+footer{
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+    background-image: url(../assets/elementosgráficos/Backgroundfooter.png);
+    align-items: center;
+}
+.textofooter{
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #BE4604;
+}
+
+.linksrrss{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.wa{
+    position: fixed;
+    bottom: 70px;
+    right: 20px;
+}
+
+.hero{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
+.images {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    display: flex;
+    flex-flow: colum wrap;
+    justify-content: space-between;  
+    gap: 10px;
+}
+
